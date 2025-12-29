@@ -14,26 +14,36 @@ class HomePage extends StatelessWidget {
       appBar: AppBar(
         elevation: 4.0,
         titleSpacing: appBarPadding,
-        title: Text('Klevercode', style: Theme.of(context).textTheme.bodyLarge),
+        title: Text(
+          'Klevercode app',
+          style: Theme.of(context).textTheme.bodyLarge,
+        ),
         backgroundColor: const Color(0xFF003459),
         iconTheme: const IconThemeData(color: Colors.white),
         actions: [
           TextButton(
             onPressed: () {},
-            child: const Text('PROCAMP', style: TextStyle(color: Colors.white)),
+            child: const Text(
+              'PROCAMP',
+              style: TextStyle(color: Color.fromARGB(255, 15, 14, 14)),
+            ),
           ),
           TextButton(
             onPressed: () {},
             child: const Text(
               'Eligibility',
-              style: TextStyle(color: Colors.white),
+              
+              style: TextStyle(color: Color.fromARGB(255, 16, 16, 16)),
             ),
           ),
           TextButton(
             onPressed: () {
               context.go('/signin');
             },
-            child: const Text('Signin', style: TextStyle(color: Colors.white)),
+            child: const Text(
+              'Signin',
+              style: TextStyle(color: Color.fromARGB(255, 11, 9, 9)),
+            ),
           ),
           SizedBox(width: appBarPadding),
         ],
