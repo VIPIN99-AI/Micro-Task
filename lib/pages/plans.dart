@@ -154,7 +154,7 @@ class PlansPage extends StatelessWidget {
             ElevatedButton(
               onPressed: () {},
               style: ElevatedButton.styleFrom(
-                backgroundColor: const Color(0xFF003459),
+                backgroundColor: const Color.fromARGB(255, 193, 2, 2),
                 foregroundColor: Colors.white,
                 padding: const EdgeInsets.symmetric(
                   horizontal: 30,
