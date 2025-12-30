@@ -13,7 +13,7 @@ class PlansPage extends StatelessWidget {
             child: Column(
               children: [
                 Text(
-                  'Coaching Plans',
+                  'Coaching Plans xxxxxxx',
                   style: Theme.of(context).textTheme.titleLarge,
                   textAlign: TextAlign.center,
                 ),
