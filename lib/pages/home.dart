@@ -28,7 +28,7 @@ class HomePage extends StatelessWidget {
             ),
             const SizedBox(width: 10),
             const Text(
-              'MicroTask',
+              'KleverCode',
               style: TextStyle(
                 color: Color(0xFF1A1C1E),
                 fontWeight: FontWeight.bold,
@@ -170,7 +170,7 @@ class HomePage extends StatelessWidget {
                   children: [
                     const TextSpan(text: 'Break Big Projects into\n'),
                     TextSpan(
-                      text: 'Paid Micro Tasks',
+                      text: 'Paid KleverCode Tasks',
                       style: const TextStyle(color: Color(0xFF26A69A)),
                     ),
                   ],
@@ -273,7 +273,7 @@ class HomePage extends StatelessWidget {
                 alignment: WrapAlignment.center,
                 children: [
                   _buildFeatureDot('Fixed Payouts'),
-                  _buildFeatureDot('No Unpaid Work'),
+                  _buildFeatureDot('Task Based Payouts'),
                   _buildFeatureDot('Clear Deliverables'),
                 ],
               ),

@@ -6,6 +6,7 @@ import 'firebase_options.dart';
 import 'pages/home.dart';
 import 'pages/signin.dart';
 import 'pages/plans.dart';
+import 'pages/user_home.dart';
 
 void main() async {
   WidgetsFlutterBinding.ensureInitialized();
@@ -18,6 +19,10 @@ final _router = GoRouter(
     GoRoute(path: '/', builder: (context, state) => const HomePage()),
     GoRoute(path: '/signin', builder: (context, state) => const SignInPage()),
     GoRoute(path: '/plans', builder: (context, state) => const PlansPage()),
+    GoRoute(
+      path: '/user_home',
+      builder: (context, state) => const UserHomePage(),
+    ),
   ],
 );
 
